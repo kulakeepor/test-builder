@@ -1,0 +1,89 @@
+{
+  "output_dir": "/tmp/testbuilder_check",
+  "_说明": "test-builder spec 模板。output_dir 可省略（默认 spec 文件所在目录）；试卷块顺序任意组合：question/leadin/table/image/note。answers.entries 的 part 指向 answers.parts 下标，按变化分组输出标题。",
+  "test": {
+    "filename": "化学前测_Ch1-Ch3_20题.docx",
+    "title": "化学前测 Chemistry Pre-Learning Exam",
+    "subtitle": "Chapters 1–3 · 共 20 题 · 每题 1 分",
+    "info_line": "Name 姓名 ____________________　　Date 日期 ____________　　Score 得分 ________ / 20",
+    "instructions": "说明：本卷用于学前摸底，覆盖 Chapter 3 全部核心题及 Chapter 1、2 各 5 道核心题。请独立完成，不要查阅课本。考试时间约 40 分钟。",
+    "answer_grid": {"first": 1, "last": 20, "per_row": 10, "caption": "答题卡 Answer Sheet · 请将选择题答案填入下表"},
+    "parts": [
+      {
+        "title": "Part I · Chapter 1 Introduction to Chemistry（第 1–5 题）",
+        "blocks": [
+          {"type": "question", "num": 1, "stem": "Matter is defined as anything that", "options": [["a", "exists in nature."], ["b", "is solid to the touch."], ["c", "is found in the universe."], ["d", "has mass and takes up space."]]},
+          {"type": "question", "num": 2, "stem": "Mass is preferred as a measurement over weight for all of the following reasons EXCEPT", "options": [["a", "it has the same value everywhere on Earth."], ["b", "it is independent of gravitational forces."], ["c", "it becomes less in outer space, farther from Earth."], ["d", "it is a constant measure of the amount of matter."]]},
+          {"type": "leadin", "text": "Interpreting Tables and Graphs　Use the table and the graph to answer questions 3–5."},
+          {"type": "table", "caption": "Page From a Student's Laboratory Notebook", "headers": ["Step", "Notes"], "rows": [["Observation", "Carbonated beverages taste fizzier (more gassy) when they are warm than when they are cold. (Carbonated beverages are fizzy because they contain dissolved carbon dioxide gas.)"], ["Hypothesis", "At higher temperatures, greater amounts of carbon dioxide gas will dissolve in a liquid. This is the same relationship between temperature and solubility seen with solids."], ["Experiment", "Measure the mass of carbon dioxide (CO₂) in different samples of the same carbonated beverage at different temperatures."], ["Data Analysis", "See graph below."], ["Conclusion", "?"]]},
+          {"type": "image", "path": "/tmp/chemtest/co2_graph.png", "width_cm": 11.5},
+          {"type": "question", "num": 3, "stem": "What must be a constant during the experiment?", "options": [["a", "temperature"], ["b", "mass of CO₂ dissolved in each sample"], ["c", "amount of beverage in each sample"], ["d", "independent variable"]]},
+          {"type": "question", "num": 4, "stem": "Assuming that all of the experimental data are correct, what is a reasonable conclusion for this experiment?", "options": [["a", "Greater amounts of CO₂ dissolve in a liquid at lower temperatures."], ["b", "The different samples of beverage contained the same amount of CO₂ at each temperature."], ["c", "The relationship between temperature and solubility seen with solids is the same as the one seen with CO₂."], ["d", "CO₂ dissolves better in a liquid at higher temperatures."]]},
+          {"type": "question", "num": 5, "stem": "The scientific method used by this student showed that", "options": [["a", "the hypothesis is supported by the experimental data."], ["b", "the observation accurately describes what occurs in nature."], ["c", "the experiment is poorly planned."], ["d", "the hypothesis should be thrown out."]]}
+        ]
+      },
+      {
+        "title": "Part II · Chapter 2 Data Analysis（第 6–10 题）",
+        "blocks": [
+          {"type": "question", "num": 6, "stem": "Which of the following values is NOT equivalent to the others?", "options": [["a", "500 meters"], ["b", "0.5 kilometers"], ["c", "5000 centimeters"], ["d", "5 × 10¹¹ nanometers"]]},
+          {"type": "question", "num": 7, "stem": "Three students measured the length of a stamp whose accepted length is 2.71 cm. Based on the table, which statement is true?", "options": [["a", "Student 2 is both precise and accurate."], ["b", "Student 1 is more accurate than Student 3."], ["c", "Student 2 is less precise than Student 1."], ["d", "Student 3 is both precise and accurate."]]},
+          {"type": "table", "caption": "Measured Values for a Stamp's Length", "headers": ["", "Student 1", "Student 2", "Student 3"], "rows": [["Trial 1", "2.60 cm", "2.70 cm", "2.75 cm"], ["Trial 2", "2.72 cm", "2.69 cm", "2.74 cm"], ["Trial 3", "2.65 cm", "2.71 cm", "2.64 cm"], ["Average", "2.66 cm", "2.70 cm", "2.71 cm"]]},
+          {"type": "leadin", "text": "Interpreting Graphs　Use the graph to answer questions 8–10."},
+          {"type": "image", "path": "/tmp/chemtest/ice_graph.png", "width_cm": 11.5},
+          {"type": "question", "num": 8, "stem": "Using the graph, a student reported the age of an ice layer at 705 m as 4.250 × 10⁴ years. The accepted value for the age of this ice layer is 4.268 × 10⁴ years. What is the percent error of the student's value?", "options": [["a", "0.4217%"], ["b", "99.58%"], ["c", "0.4235%"], ["d", "1.800%"]]},
+          {"type": "question", "num": 9, "stem": "The slope of the graph is about ______.", "options": [["a", "80 years/m"], ["b", "80 m/year"], ["c", "0.015 years/m"], ["d", "1500 m/year"]]},
+          {"type": "question", "num": 10, "stem": "What age is an ice layer found at a depth of 1000 m?", "options": [["a", "6.75 × 10⁴ years"], ["b", "7.00 × 10⁴ years"], ["c", "6.25 × 10⁴ years"], ["d", "6.5 × 10⁴ years"]]}
+        ]
+      },
+      {
+        "title": "Part III · Chapter 3 Matter — Properties and Changes（第 11–20 题）",
+        "blocks": [
+          {"type": "leadin", "text": "Interpreting Tables　Use the table to answer questions 11 and 12."},
+          {"type": "table", "caption": "Mass Analysis of Two Chlorine–Fluorine Compound Samples", "headers": ["Sample", "Mass chlorine (g)", "Mass fluorine (g)", "%Cl", "%F"], "rows": [["I", "13.022", "6.978", "65.11", "34.89"], ["II", "5.753", "9.248", "?", "?"]]},
+          {"type": "question", "num": 11, "stem": "What are the values for %Cl and %F, respectively, for Sample II?", "options": [["a", "0.622 and 61.65"], ["b", "61.65 and 38.35"], ["c", "38.35 and 0.622"], ["d", "38.35 and 61.65"]]},
+          {"type": "question", "num": 12, "stem": "Which of the following statements best describes the relationship between the two samples?", "options": [["a", "The compound in Sample I is the same as in Sample II. Therefore, the mass ratio of Cl to F in both samples will obey the law of definite proportions."], ["b", "The compound in Sample I is the same as in Sample II. Therefore, the mass ratio of Cl to F in both samples will obey the law of multiple proportions."], ["c", "The compound in Sample I is not the same as in Sample II. Therefore, the mass ratio of Cl to F in both samples will obey the law of definite proportions."], ["d", "The compound in Sample I is not the same as in Sample II. Therefore, the mass ratio of Cl to F in both samples will obey the law of multiple proportions."]]},
+          {"type": "question", "num": 13, "stem": "After elements A and B react to completion in a closed container, the ratio of masses of A and B in the container will be the same as before the reaction. This is true because of the law of", "options": [["a", "definite proportions."], ["b", "multiple proportions."], ["c", "conservation of mass."], ["d", "conservation of energy."]]},
+          {"type": "question", "num": 14, "stem": "All of the following are physical properties of table sugar (sucrose) EXCEPT", "options": [["a", "forms solid crystals at room temperature."], ["b", "appears as crystals white in color."], ["c", "breaks down into carbon and water vapor when heated."], ["d", "tastes sweet."]]},
+          {"type": "question", "num": 15, "stem": "A substance is said to be in the solid state if", "options": [["a", "it is hard and rigid."], ["b", "it can be compressed into a smaller volume."], ["c", "it takes the shape of its container."], ["d", "its matter particles are close together."]]},
+          {"type": "question", "num": 16, "stem": "Na, K, Li, and Cs all share very similar chemical properties. In the periodic table of elements, they most likely belong to the same", "options": [["a", "row."], ["b", "period."], ["c", "group."], ["d", "element."]]},
+          {"type": "question", "num": 17, "stem": "A heterogeneous mixture", "options": [["a", "cannot be separated by physical means."], ["b", "is composed of distinct areas of composition."], ["c", "is also called a solution."], ["d", "has the same composition throughout."]]},
+          {"type": "question", "num": 18, "stem": "What is the percent by mass of sulfur in sulfuric acid, H₂SO₄?", "options": [["a", "32.69%"], ["b", "64.13%"], ["c", "16.31%"], ["d", "48.57%"]]},
+          {"type": "question", "num": 19, "stem": "Magnesium reacts explosively with oxygen to form magnesium oxide. All of the following are true of this reaction EXCEPT", "options": [["a", "The mass of magnesium oxide produced equals the mass of magnesium consumed plus the mass of oxygen consumed."], ["b", "The reaction describes the formation of a new substance."], ["c", "The product of the reaction, magnesium oxide, is a chemical compound."], ["d", "Magnesium oxide has physical and chemical properties similar to both oxygen and magnesium."]]},
+          {"type": "question", "num": 20, "stem": "Which of the following is NOT a chemical reaction?", "options": [["a", "dissolution of sodium chloride in water"], ["b", "combustion of gasoline"], ["c", "fading of wallpaper by sunlight"], ["d", "curdling of milk"]]}
+        ]
+      }
+    ]
+  },
+  "answers": {
+    "filename": "化学前测_Ch1-Ch3_20题_参考答案.docx",
+    "title": "化学前测 参考答案（Chapters 1–3 · 20 题）",
+    "parts": ["Part I · Chapter 1（第 1–5 题）", "Part II · Chapter 2（第 6–10 题）", "Part III · Chapter 3（第 11–20 题）"],
+    "entries": [
+      {"num": 1, "part": 0, "source": "Chapter 1 原第 1 题", "answer": "d", "explanation": "物质（matter）的定义是：任何具有质量并占据空间的东西。存在于自然界、能触摸到、或存在于宇宙中，都不是充分定义。"},
+      {"num": 2, "part": 0, "source": "Chapter 1 原第 2 题", "answer": "c", "explanation": "质量（mass）是物质的量，不随地点或重力变化；重量（weight）才会随重力改变。“到外太空质量变小”描述的是重量，不是选用质量的理由。"},
+      {"num": 3, "part": 0, "source": "Chapter 1 原第 5 题", "answer": "c", "explanation": "实验在不同温度下测定同一种碳酸饮料中溶解的 CO₂ 质量。温度是自变量，CO₂ 质量是因变量，必须保持不变的是每份样品的饮料用量（常量/控制变量）。"},
+      {"num": 4, "part": 0, "source": "Chapter 1 原第 6 题", "answer": "a", "explanation": "图中溶解 CO₂ 的质量随温度升高而下降，说明气体在较低温度下溶解度更大；固体通常随温度升高更易溶，气体相反，故假设中“与固体相同”不成立。"},
+      {"num": 5, "part": 0, "source": "Chapter 1 原第 7 题", "answer": "d", "explanation": "假设是“温度越高，溶解的 CO₂ 越多”，实验数据与假设相反，科学方法要求放弃或修正该假设，而不是认为实验设计很差。"},
+      {"num": 6, "part": 1, "source": "Chapter 2 原第 2 题", "answer": "c", "explanation": "500 m = 0.5 km = 5 × 10¹¹ nm；但 5000 cm = 50 m，与其余三项不等价。"},
+      {"num": 7, "part": 1, "source": "Chapter 2 原第 4 题", "answer": "a", "explanation": "公认值 2.71 cm。学生 2 三次测量 2.70 / 2.69 / 2.71 彼此接近（精密）且平均值 2.70 接近公认值（准确）。学生 3 平均值虽为 2.71，但数据分散，不精密；学生 1 两者皆不足。"},
+      {"num": 8, "part": 1, "source": "Chapter 2 原第 7 题", "answer": "a", "explanation": "百分误差 = |实验值 − 公认值| / 公认值 × 100% = |4.250×10⁴ − 4.268×10⁴| / 4.268×10⁴ × 100% ≈ 0.4217%。分母必须用公认值；误用实验值作分母会得到干扰项 0.4235%。"},
+      {"num": 9, "part": 1, "source": "Chapter 2 原第 8 题", "answer": "a", "explanation": "纵轴为冰层年龄（年），横轴为深度（m），斜率 = Δ年龄/Δ深度。由图约每加深 200 m 年龄增加 16 000 年，斜率 ≈ 80 years/m，单位不是 m/year。"},
+      {"num": 10, "part": 1, "source": "Chapter 2 原第 9 题", "answer": "d", "explanation": "外推：705 m 处 4.268×10⁴ 年，斜率约 80 years/m，42680 + 80 × (1000 − 705) ≈ 6.63×10⁴ 年；把直线延长到 1000 m 约落在 65 000 年附近，最接近 6.5 × 10⁴ 年。"},
+      {"num": 11, "part": 2, "source": "Chapter 3 原第 1 题", "answer": "d", "explanation": "Sample II 总质量 = 5.753 + 9.248 = 15.001 g。%Cl = 5.753 / 15.001 × 100% = 38.35%；%F = 9.248 / 15.001 × 100% = 61.65%。"},
+      {"num": 12, "part": 2, "source": "Chapter 3 原第 2 题", "answer": "d", "explanation": "Sample I 中 Cl:F 质量比 ≈ 1.87，Sample II 中 ≈ 0.622，两者不同，说明是两种不同化合物；相同两种元素形成多种化合物、质量比不同，符合倍比定律。"},
+      {"num": 13, "part": 2, "source": "Chapter 3 原第 3 题", "answer": "c", "explanation": "密闭容器中反应前后 A、B 的总质量不变，这是质量守恒定律的体现。"},
+      {"num": 14, "part": 2, "source": "Chapter 3 原第 4 题", "answer": "c", "explanation": "“受热分解为碳和水蒸气”涉及生成新物质，属于化学性质；晶体形态、白色、甜味均为物理性质。"},
+      {"num": 15, "part": 2, "source": "Chapter 3 原第 5 题", "answer": "d", "explanation": "固体的微观特征是粒子紧密排列，有固定形状和体积；“坚硬”并非所有固体的判据，可压缩与随容器变形分别是气体和液体的特征。"},
+      {"num": 16, "part": 2, "source": "Chapter 3 原第 6 题", "answer": "c", "explanation": "Na、K、Li、Cs 化学性质相似，同属第 1 主族（碱金属），即同一族（group）。"},
+      {"num": 17, "part": 2, "source": "Chapter 3 原第 7 题", "answer": "b", "explanation": "非均相混合物由组成不同的区域构成；组成处处相同的是均相混合物（溶液），混合物都能用物理方法分离。"},
+      {"num": 18, "part": 2, "source": "Chapter 3 原第 8 题", "answer": "a", "explanation": "H₂SO₄ 摩尔质量 ≈ 2(1.008) + 32.06 + 4(16.00) = 98.08 g/mol，S 的质量分数 = 32.06 / 98.08 × 100% ≈ 32.69%。"},
+      {"num": 19, "part": 2, "source": "Chapter 3 原第 9 题", "answer": "d", "explanation": "化合物 MgO 的性质与其组成元素（Mg、O₂）完全不同，d 错误；其余选项分别体现质量守恒、新物质生成、化合物概念，均正确。"},
+      {"num": 20, "part": 2, "source": "Chapter 3 原第 10 题", "answer": "a", "explanation": "氯化钠溶于水是物理变化（未生成新物质）；燃烧汽油、阳光使墙纸褪色、牛奶凝乳均为化学变化。"}
+    ],
+    "interpretation": [
+      "· Part I（1–5 题）≤ 3 分：需复习科学方法——控制变量、数据解读、假设的检验与修正。",
+      "· Part II（6–10 题）≤ 3 分：需复习单位换算、精确度与准确度、百分误差、图表解读（斜率与外推）。",
+      "· Part III（11–20 题）≤ 6 分：物质与变化是后续章节的直接基础，建议开课前重点补习本部分。"
+    ]
+  }
+}
