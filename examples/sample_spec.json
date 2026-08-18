@@ -1,0 +1,112 @@
+{
+  "_说明": "test-builder 示例卷（可跑回归 fixture）：题目全部为自造演示题，无版权问题。output_dir 可省略（默认 spec 所在目录）；试卷块顺序任意组合：question/leadin/table/image/note；image.path 支持相对路径（相对本 spec 文件所在目录）。",
+  "test": {
+    "filename": "Sample_Chemistry_Basics_20题.docx",
+    "title": "Chemistry Basics — Sample Exam",
+    "subtitle": "示例卷 · Matter · Measurement · Changes（自造演示题）",
+    "info_line": "Name: ________________    Date: ________________    Score: ______ / 20",
+    "instructions": "共 20 题，建议时长 40 分钟。请将选择题答案填入上方答题卡。",
+    "answer_grid": {"first": 1, "last": 20, "per_row": 10, "caption": "Answer Sheet 答题卡"},
+    "parts": [
+      {
+        "title": "Part I · Matter and Measurement（第 1–5 题）",
+        "blocks": [
+          {"type": "question", "num": 1, "stem": "Which of the following is a chemical property of a substance?",
+           "options": [["a", "its silvery color"], ["b", "its mass of 24 g"], ["c", "its ability to burn in air"], ["d", "its length of 5.0 cm"]]},
+          {"type": "question", "num": 2, "stem": "A student records a volume as 22.4 mL. Based on the recording alone, the graduated cylinder most likely had its smallest markings at",
+           "options": [["a", "1 mL"], ["b", "0.1 mL"], ["c", "0.01 mL"], ["d", "10 mL"]]},
+          {"type": "leadin", "text": "Interpreting Tables　Use the table to answer questions 3 and 4."},
+          {"type": "table", "caption": "Length of the Same Metal Block Measured by Three Students",
+           "headers": ["", "Student A", "Student B", "Student C"],
+           "rows": [["Trial 1", "5.01 cm", "5.22 cm", "5.02 cm"], ["Trial 2", "5.03 cm", "5.20 cm", "5.03 cm"], ["Trial 3", "5.02 cm", "5.21 cm", "6.02 cm"], ["Average", "5.02 cm", "5.21 cm", "5.36 cm"]]},
+          {"type": "question", "num": 3, "stem": "Which student's measurements are the most precise?",
+           "options": [["a", "Student A"], ["b", "Student B"], ["c", "Student C"], ["d", "All three are equally precise"]]},
+          {"type": "question", "num": 4, "stem": "If the true length of the block is 5.20 cm, which student's data are the most accurate?",
+           "options": [["a", "Student A"], ["b", "Student B"], ["c", "Student C"], ["d", "Students A and C"]]},
+          {"type": "question", "num": 5, "stem": "A cube has sides of 2.0 cm and a mass of 32.0 g. Its density is",
+           "options": [["a", "2.0 g/cm³"], ["b", "4.0 g/cm³"], ["c", "8.0 g/cm³"], ["d", "16.0 g/cm³"]]}
+        ]
+      },
+      {
+        "title": "Part II · Solubility and Solutions（第 6–10 题）",
+        "blocks": [
+          {"type": "question", "num": 6, "stem": "The solubility of a solid solute in water generally increases when the water is",
+           "options": [["a", "cooled"], ["b", "heated"], ["c", "stirred faster"], ["d", "placed under higher pressure"]]},
+          {"type": "leadin", "text": "Interpreting Graphs　Use the graph to answer questions 7 and 8."},
+          {"type": "image", "path": "assets/solubility_graph.png", "width_cm": 11.5},
+          {"type": "question", "num": 7, "stem": "According to the graph, the solubility of Sugar X at 40 °C is closest to",
+           "options": [["a", "180 g"], ["b", "204 g"], ["c", "221 g"], ["d", "240 g"]]},
+          {"type": "question", "num": 8, "stem": "At which temperature do Sugar X and Sugar Y have the same solubility?",
+           "options": [["a", "0 °C"], ["b", "50 °C"], ["c", "100 °C"], ["d", "The curves never meet"]]},
+          {"type": "leadin", "text": "Interpreting Tables　Use the table to answer question 9."},
+          {"type": "table", "caption": "Solubility of Two Salts in Water at 20 °C",
+           "headers": ["Salt", "Solubility (g / 100 g water)"],
+           "rows": [["Salt P", "36"], ["Salt Q", "8"]]},
+          {"type": "question", "num": 9, "stem": "If 20 g of each salt is stirred into 100 g of water at 20 °C, the resulting mixtures are",
+           "options": [["a", "both unsaturated"], ["b", "both saturated with undissolved solid"], ["c", "P unsaturated, Q saturated with undissolved solid"], ["d", "P saturated with undissolved solid, Q unsaturated"]]},
+          {"type": "question", "num": 10, "stem": "Which change would make an unsaturated sugar solution become saturated, without adding more sugar?",
+           "options": [["a", "heating the solution"], ["b", "adding more water"], ["c", "cooling the solution"], ["d", "stirring the solution vigorously"]]}
+        ]
+      },
+      {
+        "title": "Part III · Matter, Changes, and Reactions（第 11–20 题）",
+        "blocks": [
+          {"type": "question", "num": 11, "stem": "Which of the following indicates that a chemical change has definitely occurred?",
+           "options": [["a", "the state changes from solid to liquid"], ["b", "the shape changes from a cube to a sphere"], ["c", "a gas forms when two clear liquids are mixed"], ["d", "a solid dissolves in water"]]},
+          {"type": "question", "num": 12, "stem": "Which substance is a compound?",
+           "options": [["a", "oxygen (O₂)"], ["b", "water (H₂O)"], ["c", "air"], ["d", "brass"]]},
+          {"type": "question", "num": 13, "stem": "In the equation 2 H₂ + O₂ → 2 H₂O, the number of oxygen atoms on each side is",
+           "options": [["a", "1"], ["b", "2"], ["c", "3"], ["d", "4"]]},
+          {"type": "question", "num": 14, "stem": "4.0 g of hydrogen burns in excess oxygen. If 36.0 g of water forms, the mass of oxygen that reacted is",
+           "options": [["a", "32.0 g"], ["b", "36.0 g"], ["c", "40.0 g"], ["d", "cannot be determined"]]},
+          {"type": "leadin", "text": "Interpreting Graphs　Use the heating curve to answer questions 15 and 16."},
+          {"type": "image", "path": "assets/heating_curve.png", "width_cm": 11.5},
+          {"type": "question", "num": 15, "stem": "The first flat (level) portion of the curve represents",
+           "options": [["a", "the boiling of the liquid"], ["b", "the melting of the solid"], ["c", "a rise in temperature of the solid"], ["d", "a chemical reaction taking place"]]},
+          {"type": "question", "num": 16, "stem": "During the second flat portion of the curve, the substance is",
+           "options": [["a", "all solid"], ["b", "all liquid, heating up"], ["c", "boiling: liquid and gas together"], ["d", "all gas"]]},
+          {"type": "question", "num": 17, "stem": "Mixing two clear solutions produces a solid that settles out. The solid is called",
+           "options": [["a", "a solute"], ["b", "a precipitate"], ["c", "an alloy"], ["d", "a colloid"]]},
+          {"type": "question", "num": 18, "stem": "When charcoal burns completely in oxygen, the product is",
+           "options": [["a", "carbon dioxide gas only"], ["b", "carbon monoxide gas only"], ["c", "ash and smoke only"], ["d", "no new substance"]]},
+          {"type": "question", "num": 19, "stem": "Which technique best separates sand from a sand–salt water mixture?",
+           "options": [["a", "filtration, then evaporating the water"], ["b", "using a magnet"], ["c", "distillation only, in one step"], ["d", "letting the sand settle is the only way"]]},
+          {"type": "question", "num": 20, "stem": "A white powder is analyzed: every sample, large or small, contains calcium and chlorine in the same mass ratio. The powder is",
+           "options": [["a", "a homogeneous mixture"], ["b", "a compound"], ["c", "an element"], ["d", "a heterogeneous mixture"]]}
+        ]
+      }
+    ]
+  },
+  "answers": {
+    "filename": "Sample_Chemistry_Basics_20题_参考答案.docx",
+    "title": "Chemistry Basics — Sample Exam 参考答案",
+    "parts": ["Part I · Matter and Measurement（第 1–5 题）", "Part II · Solubility and Solutions（第 6–10 题）", "Part III · Matter, Changes, and Reactions（第 11–20 题）"],
+    "entries": [
+      {"num": 1, "part": 0, "source": "自造演示题", "answer": "c", "explanation": "可燃性（ability to burn）是物质在化学反应中表现出的性质，属于化学性质；颜色、质量、长度都不涉及生成新物质。"},
+      {"num": 2, "part": 0, "source": "自造演示题", "answer": "a", "explanation": "记录规则是估读到最小刻度的下一位：22.4 mL 的末位 0.4 是估读位，说明量筒最小刻度是 1 mL。"},
+      {"num": 3, "part": 0, "source": "自造演示题", "answer": "a", "explanation": "精密度看数据彼此接近的程度：A 的三次测量 5.01/5.03/5.02 最集中；C 有一次 6.02 cm 明显偏离。"},
+      {"num": 4, "part": 0, "source": "自造演示题", "answer": "b", "explanation": "准确度看与真实值的接近程度：B 的平均值 5.21 cm 最接近真实值 5.20 cm。"},
+      {"num": 5, "part": 0, "source": "自造演示题", "answer": "b", "explanation": "V = 2.0 × 2.0 × 2.0 = 8.0 cm³；密度 = 32.0 g ÷ 8.0 cm³ = 4.0 g/cm³。"},
+      {"num": 6, "part": 1, "source": "自造演示题", "answer": "b", "explanation": "绝大多数固体溶质溶解度随温度升高而增大；搅拌只加快溶解速度，不改变溶解度；压力主要影响气体溶质。"},
+      {"num": 7, "part": 1, "source": "自造演示题", "answer": "b", "explanation": "图中 Sugar X 曲线在 40 °C 处约为 204 g/100 g 水。"},
+      {"num": 8, "part": 1, "source": "自造演示题", "answer": "d", "explanation": "图中 Sugar X 曲线全程高于 Sugar Y（0 °C 时 179 g 对 105 g，之后差距更大），两条曲线不相交。"},
+      {"num": 9, "part": 1, "source": "自造演示题", "answer": "c", "explanation": "20 °C 时 P 的溶解度是 36 g，加入 20 g 全溶，未饱和；Q 的溶解度只有 8 g，加入 20 g 只能溶 8 g，饱和且杯底剩 12 g 固体。"},
+      {"num": 10, "part": 1, "source": "自造演示题", "answer": "c", "explanation": "降温使固体溶解度下降，不饱和溶液可变为饱和；加热方向相反；加水只会更不饱和；搅拌不改变溶解度。"},
+      {"num": 11, "part": 2, "source": "自造演示题", "answer": "c", "explanation": "两种澄清液体混合产生气体，说明生成了新物质。状态、形状变化是物理变化；溶解一般也不生成新物质。"},
+      {"num": 12, "part": 2, "source": "自造演示题", "answer": "b", "explanation": "水由两种元素以固定比例化合而成，是化合物；O₂ 是单质（元素），空气和黄铜是混合物。"},
+      {"num": 13, "part": 2, "source": "自造演示题", "answer": "b", "explanation": "左边 O₂ 一个分子含 2 个氧原子；右边 2 H₂O 含 2 × 1 = 2 个氧原子，两边都是 2，方程已配平。"},
+      {"num": 14, "part": 2, "source": "自造演示题", "answer": "a", "explanation": "质量守恒：反应的氧气质量 = 生成水的质量 − 氢气质量 = 36.0 g − 4.0 g = 32.0 g。"},
+      {"num": 15, "part": 2, "source": "自造演示题", "answer": "b", "explanation": "加热曲线上第一个平台对应固体熔化：温度停在熔点不变，吸收的热量用于破坏固体结构。"},
+      {"num": 16, "part": 2, "source": "自造演示题", "answer": "c", "explanation": "第二个平台温度保持 100 °C，是液体的沸点：液体和气体共存，吸热用于汽化。"},
+      {"num": 17, "part": 2, "source": "自造演示题", "answer": "b", "explanation": "溶液中反应生成的下沉固体叫沉淀（precipitate），这是复分解反应生成不溶物的典型现象。"},
+      {"num": 18, "part": 2, "source": "自造演示题", "answer": "a", "explanation": "碳在充足氧气中完全燃烧生成二氧化碳：C + O₂ → CO₂。氧气不足才主要生成 CO。"},
+      {"num": 19, "part": 2, "source": "自造演示题", "answer": "a", "explanation": "沙不溶于水，先过滤分离出沙；滤液中的盐再用蒸发结晶回收。磁铁只对铁磁性物质有效。"},
+      {"num": 20, "part": 2, "source": "自造演示题", "answer": "b", "explanation": "任何大小的样品中元素质量比都固定，正是化合物（定组成定律）的特征；混合物的比例会随取样而变。"}
+    ],
+    "interpretation": [
+      "· Part I（1–5 题）≤ 3 分：需复习测量精度/准确度区分与密度计算。",
+      "· Part II（6–10 题）≤ 3 分：需复习溶解度曲线读图与饱和/不饱和判断。",
+      "· Part III（11–20 题）≤ 6 分：需复习物理/化学变化辨析、加热曲线与质量守恒。"
+    ]
+  }
+}

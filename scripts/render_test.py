@@ -248,8 +248,14 @@ def main():
     args = ap.parse_args()
     with open(args.spec, encoding="utf-8") as f:
         spec = json.load(f)
-    out_dir = args.out or spec.get("output_dir") or os.path.dirname(os.path.abspath(args.spec))
+    spec_dir = os.path.dirname(os.path.abspath(args.spec))
+    out_dir = args.out or spec.get("output_dir") or spec_dir
     os.makedirs(out_dir, exist_ok=True)
+    # image.path 相对路径按 spec 所在目录解析（相对 CWD 会踩坑）
+    for part in spec.get("test", {}).get("parts", []):
+        for b in part.get("blocks", []):
+            if b.get("type") == "image" and not os.path.isabs(b["path"]):
+                b["path"] = os.path.join(spec_dir, b["path"])
     p1 = build_test(spec, out_dir)
     p2 = build_answers(spec, out_dir)
     print(f"OK 已生成:\n  {p1}\n  {p2}")

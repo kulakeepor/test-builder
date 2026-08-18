@@ -38,6 +38,19 @@ cp -R test-builder ~/.claude/skills/test-builder
 42plugin install kulakeepor/test-builder
 ```
 
+## Sample 示例
+
+`examples/` 内含一套可直接跑的示例卷（20 道自造演示题，无版权问题），兼作渲染器的回归 fixture：
+
+```bash
+cd examples
+python3 ../scripts/render_test.py --spec sample_spec.json --out /tmp/out
+```
+
+产出试卷（含答题卡、2 图 3 表）+ 参考答案（逐题解析 + 速查表 + 分数线建议）两个 docx。
+
+改了 `render_test.py` 之后跑一遍这个 sample，就是最简单的回归测试。
+
 ## 依赖
 
 ```bash
